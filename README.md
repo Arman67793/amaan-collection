@@ -23,7 +23,7 @@ This is a free, static website starter for Amaan Collection. It includes:
 4. In the repository, open **Settings → Pages**.
 5. Under **Build and deployment**, choose **Deploy from a branch**.
 6. Choose branch **main** and folder **/(root)**, then click **Save**.
-7. Wait a few minutes. GitHub will show your free website address in the Pages section. It will look like `https://YOUR-USERNAME.github.io/amaan-collection/`.
+7. Wait a few minutes. GitHub will show your free website address in the Pages section. It will look like `https://amaan-collection/`.
 
 ## Important checkout limitations
 This is a front-end demo, not a complete ecommerce backend:

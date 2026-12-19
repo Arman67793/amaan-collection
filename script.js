@@ -3,11 +3,25 @@
 const STORE_WHATSAPP_NUMBER = "923157198047";
 
 const products = [
-  {id:9,name:"Striped Zip-Collar Polo",category:"men",price:2500,tag:"MEN",image:"assets/striped-zip-polo.webp"}
-];const products = [
-{id:9,name:"Striped Zip-Collar Polo",category:"men",price:2500,tag:"MEN",image:"assets/striped-zip-polo.webp"},
-{id:11,name:"Teal & White Tracksuit Set",category:"men",price:5000,tag:"MEN",image:"assets/teal-white-tracksuit.webp"}
+  {
+    id: 9,
+    name: "Striped Zip-Collar Polo",
+    category: "men",
+    price: 2500,
+    tag: "MEN",
+    image: "assets/striped-zip-polo.webp"
+  },
+  {
+    id: 11,
+    name: "Teal & White Tracksuit Set",
+    category: "men",
+    price: 5000,
+    tag: "MEN",
+    image: "assets/teal-white-tracksuit.webp.jfif"
+  }
 ];
+
+
 let cart = JSON.parse(localStorage.getItem("amaanCart") || "[]");
 const money = n => "Rs. " + Number(n).toLocaleString("en-PK");
 const productGrid = document.getElementById("productGrid");

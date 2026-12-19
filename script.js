@@ -3,16 +3,8 @@
 const STORE_WHATSAPP_NUMBER = "923157198047";
 
 const products = [
-  {id:9,name:"Striped Zip-Collar Polo",category:"men",price:0,tag:"MEN",image:"assets/striped-zip-polo.webp"},
-  {id:1,name:"The Essential Blazer",category:"men",price:8490,tag:"MEN",image:"https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80"},
-  {id:2,name:"The Modern Classic",category:"women",price:6990,tag:"WOMEN",image:"https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=80"},
-  {id:3,name:"Everyday Structure",category:"men",price:5290,tag:"MEN",image:"https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80"},
-  {id:4,name:"The Evening Edit",category:"women",price:9290,tag:"WOMEN",image:"https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=700&q=80"},
-  {id:5,name:"Refined Essentials",category:"men",price:4590,tag:"MEN",image:"https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=700&q=80"},
-  {id:6,name:"Soft Tailoring",category:"women",price:7890,tag:"WOMEN",image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80"},
-  {id:7,name:"The Signature Shirt",category:"men",price:3990,tag:"MEN",image:"https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=700&q=80"},
-  {id:8,name:"Modern Minimal",category:"women",price:6490,tag:"WOMEN",image:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80"}
-];
+  {id:9,name:"Striped Zip-Collar Polo",category:"men",price:2500,tag:"MEN",image:"assets/striped-zip-polo.webp"},
+  
 let cart = JSON.parse(localStorage.getItem("amaanCart") || "[]");
 const money = n => "Rs. " + Number(n).toLocaleString("en-PK");
 const productGrid = document.getElementById("productGrid");

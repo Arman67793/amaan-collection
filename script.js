@@ -2,14 +2,24 @@
 // Use country code + number with digits only, e.g. 923001234567 (no +, spaces or dashes).
 const STORE_WHATSAPP_NUMBER = "923157198047";
 
-{
-  id: 12,
-  name: "Baggy Tracksuit",
-  category: "men",
-  price: 5000,
-  tag: "MEN",
-  image: "assets/teal-white-tracksuit.webp.jfif"
-}const products = [
+const products = [
+  {
+    id: 9,
+    name: "Striped Zip-Collar Polo",
+    category: "men",
+    price: 2500,
+    tag: "MEN",
+    image: "assets/striped-zip-polo.webp"
+  },
+  {
+    id: 12,
+    name: "Baggy Tracksuit",
+    category: "men",
+    price: 5000,
+    tag: "MEN",
+    image: "assets/teal-white-tracksuit.webp.jfif"
+  }
+];
   {
     id: 9,
     name: "Striped Zip-Collar Polo",

@@ -11,14 +11,7 @@ const products = [
     tag: "MEN",
     image: "assets/striped-zip-polo.webp"
   },
-  {
-    id: 11,
-    name: "Teal & White Tracksuit Set",
-    category: "men",
-    price: 5000,
-    tag: "MEN",
-    image: "assets/teal-white-tracksuit.webp.jfif"
-  }
+ 
 ];
 
 

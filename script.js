@@ -20,16 +20,7 @@ const products = [
     image: "assets/teal-white-tracksuit.webp.jfif"
   }
 ];
-  {
-    id: 9,
-    name: "Striped Zip-Collar Polo",
-    category: "men",
-    price: 2500,
-    tag: "MEN",
-    image: "assets/striped-zip-polo.webp"
-  },
  
-];
 
 
 let cart = JSON.parse(localStorage.getItem("amaanCart") || "[]");
